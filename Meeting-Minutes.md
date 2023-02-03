@@ -1,4 +1,4 @@
-Welcome to the Big-Eaters-soen341project2023 wiki!
+## Welcome to the Big-Eaters-soen341project2023 wiki!
 
 1rst Meeting (January 20th, 2023): 
 Explore github. Created the first repository and created a skeleton readMe. 
