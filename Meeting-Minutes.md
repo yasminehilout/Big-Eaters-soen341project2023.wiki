@@ -1,5 +1,5 @@
 
-1rst Meeting (January 20th, 2023): 
+1st Meeting (January 20th, 2023): 
 Explore github. Created the first repository and created a skeleton README. 
 
 2nd Meeting (January 27th, 2023): 
@@ -12,3 +12,12 @@ The user stories have been updated and the core features added.
 
 4th Meeting (February 1rst, 2023): 
 We added the issues to the project and completed our tasks
+
+5th Meeting ??
+
+6th Meeting (February 10th, 2023):
+We discussed project deadlines and user stories for sprint 2.
+Whole team worked on a design draft for the main page.
+
+7th Meeting (February 15th, 2023):
+Split the tasks and designed the interface + infrastructure for Sprint 2.
