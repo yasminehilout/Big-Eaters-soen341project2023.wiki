@@ -1,23 +1,33 @@
 
-1st Meeting (January 20th, 2023): 
-Explore github. Created the first repository and created a skeleton README. 
+Meeting (January 20th, 2023): 30 mins
+Explore GitHub. Created the first repository and created a skeleton README. 
 
-2nd Meeting (January 27th, 2023): 
+Meeting (January 27th, 2023): 1 hours
 Created Issues, and milestones. Each Milestone is a sprint.
 
-3rd Meeting (January 29th, 2023): 
+Meeting (January 29th, 2023): 1 hours
 In this meeting, we have discussed the specifications of the project, divided the task for each team members, as well as plan for the next sprint.
 README page has been updated [[Task #1]](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/1)
 The user stories have been updated and the core features added.
 
-4th Meeting (February 1rst, 2023): 
+Meeting (February 1rst, 2023): 30 mins
 We added the issues to the project and completed our tasks
 
-5th Meeting ??
+Meeting ??
 
-6th Meeting (February 10th, 2023):
+Meeting (February 10th, 2023): 1 hours
 We discussed project deadlines and user stories for sprint 2.
 Whole team worked on a design draft for the main page.
 
-7th Meeting (February 15th, 2023):
+Meeting (February 15th, 2023): 30 mins
 Split the tasks and designed the interface + infrastructure for Sprint 2.
+
+Meeting (February 16th, 2023): 30 mins
+Updated the team on progress and made necessary adjustments for each workflow.
+
+Meeting (February 17th, 2023): 1 hour
+Added new task to finish for Sprint 2 after TA's suggestions.
+
+Meeting (February 20th, 2023): 1 hour
+Split the tasks for the remaining week.
+Decided on last week final decision on Front-end and features we want worked on this sprint.
