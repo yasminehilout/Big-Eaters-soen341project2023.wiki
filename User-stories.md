@@ -1,6 +1,7 @@
 ## Good UI
 Understandable, simplistic and modern UI:
-- Material UI inspired buttons and text input [Stylize Navbar](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/17) - 3 points
+- Material UI inspired buttons and text input [Stylize Navbar](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/17) - 3 points (because ....)
+
 - Readable and multi-platform font [Stylize the Job Postings page.](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/18) - 3 points
 
 ## As a Student
