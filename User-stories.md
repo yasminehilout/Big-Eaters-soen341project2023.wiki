@@ -1,20 +1,23 @@
-## Good UI
-Understandable, simplistic and modern UI:
-- Material UI inspired buttons and text input [Stylize Navbar](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/17) - 3 points (because ....)
+## As a User
 
-- Readable and multi-platform font [Stylize the Job Postings page.](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/18) - 3 points
+As a user I want the user interface to be intuitive and aesthetically pleasing
+- Material UI inspired buttons and text input [Stylize Navbar](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/17) - 3 points (We assign 3 points for this task as the developer working on this task has had no previous experience with css, hence make the task more complicated)
+
+- Readable and multi-platform font [Stylize the Job Postings page.](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/18) - 3 points (We assign 3 points for this task given that the developer has worked with HTML and css previously and needs to develop the majority of the css for the job postings page)
 
 ## As a Student
 
 As a student I want to be able to browse job postings:
-- Sign-in / Register [Setup the user authentication](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) - 3 points
-- Generate a list of job postings from database. [Add / Delete / Modify Job Postings](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16) - 1 point
+- Sign-in / Register [Setup the user authentication](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) - 3 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 3 point due to learning curve)
+
+- Generate a list of job postings from database. [Add / Delete / Modify Job Postings](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16) - 0 point (This task is simple given that any user accessing our app will first be brought to the job browsing page. The authorization will affect whether a user can or can’t apply to a job)
+
 - (Extra) Ability to use the search bar (filtering by name)
 
 As a student I want to be able to create and modify my profile:
 - Profile Information Page 
 - Ability to submit pdf for Resume/CV
-- All are completed in [Create Pop-up Profile](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/23) - 3 points
+- All are completed in [Create Pop-up Profile](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/23) - 3 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 3 point due to learning curve. This also takes into account developing a pop up)
 
 ## As an Employer
 
@@ -22,4 +25,4 @@ As an Employer I want to be able to create and modify the job postings.
 - Add Job Postings
 - Remove Job Postings
 - Edit Job Postings
-- All are completed in [Add / Delete / Modify Job Postings](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16) - 3 points
+- All are completed in [Add / Delete / Modify Job Postings](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16) - 3 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 3 point due to learning curve. Moreover the developer needs to set up the backend in firebase)
