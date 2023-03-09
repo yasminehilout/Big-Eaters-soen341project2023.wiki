@@ -37,3 +37,7 @@ Decided on last week final decision on Front-end and features we want worked on 
 Finalized documenting User Stories.
 Made sure core features are functional.
 Discussed possible extra features
+
+### Meeting (Mars 9th, 2023): 1 hour
+Brainstorming ideas for sprint 3. Ideas brought up were: search bar, creating user types, changing behavior based on user types, integration tests we are going to do. 
+Design new databases components (relates user ids to user types.)
