@@ -23,7 +23,7 @@ Risk: This user story is very important due to its potential risks. The job post
 - Ability to submit pdf for Resume/CV 
 - All are completed in [Create Profile](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/23) - 3 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 3 point due to learning curve. This also takes into account developing a pop up).
 
-**Extra:** Profile editing page should be a popup (modal) for more pleasant UX. [User Edit Profile Menu Modal #31](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/31)
+**Extra:** Profile editing page should be a popup (modal) for more pleasant UX. [User Edit Profile Menu Modal #31](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/31) - 4 points (this developer has no previous React Experience and this task will challenge him to use components inside a Modal)
 
 ## As an Employer
 
