@@ -41,6 +41,15 @@ Risk: This user story is very important due to its potential risks. The job post
 **Extra:** Profile editing page should be a popup (modal) for more pleasant UX. [User Edit Profile Menu Modal #31](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/31).
 - 4 points (this developer has no previous React Experience and this task will challenge him to use components inside a Modal).
 
+### As a student I want to be able to apply to a job by pressing the Apply button because I want to send my information to the interested Employer
+- Apply button
+- Applications DB linking JP to Student
+- Done in [Application System for Students #33](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/33)
+- 3 points (This developer has knowledge in DB design so he will find an optimal design for Firebase to store multiple applicants in one job posting.
+
+Risk: Redundancy and incorrect memory location. If the system is designed poorly, there will be a waste of already limited memory (free Firebase version). The database could be corrupted and the information would be flawed (wrong student for wrong job and vice-versa) making the website completely useless. There should be very careful care put in the DB design to make sure that the correct information is stored in the right job. 
+
+
 ## As an Employer
 
 ### As an Employer I want to be able to create and modify the job postings.
