@@ -41,3 +41,10 @@ Discussed possible extra features
 ### Meeting (Mars 9th, 2023): 6pm (1 hour)
 Brainstorming ideas for sprint 3. Ideas brought up were: search bar, creating user types, changing behavior based on user types, integration tests we are going to do. 
 Design new databases components (relates user ids to user types.)
+
+Scott: the user should have a popup when he wants to edit his profile info
+1. AutoQA
+2. Acceptance tests
+3. Employer user type + everything related (who can see what buttons, etc...)
+4. Application system
+5. Employer applicants menu +  accept application
