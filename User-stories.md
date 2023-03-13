@@ -13,6 +13,8 @@ Risks: A potential risk with this user story is if we encounter issues related t
 
 - As an Employer I want to be able to see the job postings modification options and create buttons but not Apply buttons.
 - As a Student I want to be able to see the Apply button but not the Job postings modification options nor the create buttons.
+- Done in [Employer/Student user type + user permissions #35
+](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35)
 - 3 points (This task requires understanding of the entire project code to understand where to write permissions).
 
 Risk: If the code is faulty, there will be no visible buttons and this will create privacy issues. On the contrary there could also be no buttons making the system unusable.
