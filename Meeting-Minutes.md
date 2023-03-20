@@ -18,10 +18,11 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 # Meeting (January 27th, 2023): 1 hours
 Meeting Type: Discussion, Update
 ### Meeting Goals:
-Create and understand issues, milestones, pull requests and user stories
+Create and understand issues, milestones, pull requests and user stories, discuss technologies used
 ### Agenda: 
 * Assign roles to each team member to allow each to have an understanding of the expectations that each member has for the project
 * Create issues and milestones, where each milestone will be a sprint
+* Discuss what technologies will be used throughout, Firebase/React project (Artur)
 ### Next Steps:
 * Divide tasks
 * Specify the necessary features to be added
@@ -35,7 +36,7 @@ Meeting Type: Update, Decision
 Update user stories and assign each member tasks
 ### Agenda:
 * Discuss project specs
-* Divide tasks, here is [Sprint 1](https://github.com/users/yasminehilout/projects/2) task division
+* Divide tasks, [Sprint 1](https://github.com/users/yasminehilout/projects/2) task division (Artur)
 * README page has been updated [[Task #1]](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/1)
 * Update user stories and core features.
 ### Next Steps: 
@@ -47,23 +48,23 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 # Meeting (February 1st, 2023): 30 mins
 Meeting Type: Discussion, Update
 ### Meeting Goals:
-* Provide progress updates to project manager for sprint 1
+* Provide progress updates and finalizations to project manager for sprint 1
 ### Agenda:
 * Discuss where all members are at with their parts
-* Discuss solutions to problems that members are having with regards to the user stories they are working on
+* Clarification for how user story [Admin Account Creation](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/6) will be implemented (Scott)
 ### Next Steps: 
 * Sprint 2 user stories and task division
 ### Attendees: 
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa 
 ***
 
-# Meeting (February 2nd, 2023): 10 mins
-Meeting Type: Discussion
+# Meeting (February 2nd, 2023): 1 hours
+Meeting Type: Discussion, Decision
 ### Meeting Goals:
-Clarify some issues and elements of Sprint 2
+We discussed project deadlines and user stories for sprint 2.
 ### Agenda:
-* Understand how we want [Student Profile Management Issue](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/23) to function
-* Discuss the best option for [User Authentification](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15)
+* Divide tasks, [Sprint 2](https://github.com/users/yasminehilout/projects/4) task division (Artur)
+* Discussed project deadlines for each issue
 ### Next Steps:
 * Create UI design for main page 
 ### Attendees: 
@@ -73,10 +74,13 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 # Meeting (February 10th, 2023): 1 hours
 Meeting Type: Discussion, Decision
 ### Meeting Goals:
-We discussed project deadlines and user stories for sprint 2.
+Clarify some issues and elements of Sprint 2
 ### Agenda:
-* Create front-end design for main page
+* Update all members on Sprint 2 design changes - Changes to job postings (Yasmine) 
+* Demonstrate how CRUD system for job postings will function
 ### Next Steps: 
+* Design UI for front page
+* Specify further design elements 
 ### Attendees: 
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa 
 ***
@@ -84,8 +88,10 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 # Meeting (February 15th, 2023): 30 mins
 Meeting Type: Discussion, Decision
 ### Meeting Goals:
-Split the tasks and designed the interface + infrastructure for Sprint 2.
+Design the interface + infrastructure for main page/secondary pages
 ### Agenda:
+* Create front-end design for main page
+* Each member assigned to issue will discuss how their assigned parts will function and look, to allow for planning of layout
 ### Next Steps: 
 ### Attendees: 
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa 
@@ -96,17 +102,23 @@ Meeting Type: Discussion, Decision
 ### Meeting Goals:
 Updated the team on progress and made necessary adjustments for each workflow.
 ### Agenda:
-### Next Steps: 
+* Understand how we want [Student Profile Management Issue](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/23) to function (Justin)
+* Discuss the best option for [User Authentification](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) (Louis)
+### Next Steps:
+* Complete necessary tasks for sprint 2
+* Follow-up meeting with all members to discuss progress
 ### Attendees: 
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa 
 ***
 
 # Meeting (February 17th, 2023): 1 hour
-Meeting Type: Discussion, Decision
+Meeting Type: Update, Decision
 ### Meeting Goals:
 Added new task to finish for Sprint 2 after TA's suggestions.
 ### Agenda:
-### Next Steps: 
+* Add additional tasks to [Sprint 2](https://github.com/users/yasminehilout/projects/4) based on TA meeting
+### Next Steps:
+* Follow-up meeting with all members for progress updates
 ### Attendees: 
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa  
 ***
@@ -114,45 +126,53 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 # Meeting (February 20th, 2023): 1 hour
 Meeting Type: Discussion, Decision
 ### Meeting Goals:
-Split the tasks for the remaining week.
-Decided on last week final decision on Front-end and features we want worked on this sprint.
+Split the additional tasks per TA's suggestion, decide on final decision for front-end, and features we want worked on for Sprint 2
 ### Agenda:
+* Discuss additional features to be added in sprint 2
+* Review and finalize revision for front-end design (Scott and Catalina)
 ### Next Steps: 
 ### Attendees: 
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa  
 ***
 
 # Meeting (February 22nd, 2023): 2 hours
-Meeting Type: Discussion, Decision
+Meeting Type: Discussion, Update
 ### Meeting Goals:
-Finalized documenting User Stories.
-Made sure core features are functional.
-Discussed possible extra features
+Finalize user stories' documentation, ensure core feature functionality, discuss possible additional features
 ### Agenda:
-### Next Steps: 
+* Update team on functionality of [Student Profile Management](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/23), [Add / Delete / Modify Job Postings](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16), and [Setup the user Authentication](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) (Justin, Yasmine, Louis, Artur)
+* Demonstrate the front-end UI design of the project (Catalina, Scott)
+* Discuss possible additional features for Sprint 2 or Sprint 3
+### Next Steps:
+* Create task list for Sprint 3
+* Assign members tasks for Sprint 3
 ### Attendees: 
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa  
 ***
 
 # Meeting (March 9th, 2023): 6pm (2 hours)
-Meeting Type: Discussion, Decision
+Meeting Type: Update
 ### Meeting Goals:
-Brainstorming ideas for sprint 3. 
-Ideas brought up were: search bar, creating user types, changing behavior based on user types, integration tests we are going to do. 
-Design new databases components (relates user ids to user types.)
+Brainstorming new functionalities for Sprint 3
 ### Agenda:
-### Next Steps: 
+* Functionalities discussed: search bar, creating user types, changing behavior based on user types, integration tests we are going to do. 
+* Design new databases components which relates user ids to user types (Artur)
+### Next Steps:
+* Finalize task list and distribution for Sprint 3
 ### Attendees: 
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa 
 ***
 
 # Meeting (March 9th, 2023): (1 hour)
-Meeting Type: Discussion, Decision
+Meeting Type: Decision, Update, Discussion
 ### Meeting Goals:
-Task distribution.
-Also completed all user stories descriptions
+Task distribution and complete all user stories descriptions
 ### Agenda:
+* Divide tasks, [Sprint 3](https://github.com/users/yasminehilout/projects/6) task division (Artur)
+* Complete user story descriptions
 ### Next Steps: 
+* Finalize Sprint 3 tasks
+* Sprint 3 review and update with all members 
 ### Attendees: 
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa  
 ***
