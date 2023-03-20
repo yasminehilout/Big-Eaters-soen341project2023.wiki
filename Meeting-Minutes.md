@@ -20,7 +20,7 @@ Meeting Type: Discussion, Update
 ### Meeting Goals:
 Create and understand issues, milestones, pull requests and user stories, discuss technologies used
 ### Agenda: 
-* Assign roles to each team member to allow each to have an understanding of the expectations that each member has for the project as per [READ.ME](https://github.com/yasminehilout/Big-Eaters-soen341project2023/blob/main/README.md) file
+* Assign roles to each team member to allow each to have an understanding of the expectations that each member has for the project as per [README](https://github.com/yasminehilout/Big-Eaters-soen341project2023/blob/main/README.md) file
 * Create issues and milestones, where each milestone will be a sprint
 * Discuss what technologies will be used throughout, Firebase/React project (Artur)
 ### Next Steps:
