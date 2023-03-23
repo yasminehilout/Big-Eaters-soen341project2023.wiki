@@ -1,6 +1,6 @@
 ## As a User
 
-### As a user I want the user interface to be intuitive and aesthetically pleasing.
+### #1 As a user I want the user interface to be intuitive and aesthetically pleasing.
 - Material UI inspired buttons and text input [Stylize Navbar](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/17) 
 - 3 points (We assign 3 points for this task as the developer working on this task has had no previous experience with css, hence make the task more complicated).
 
