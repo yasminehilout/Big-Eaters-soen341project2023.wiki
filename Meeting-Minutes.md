@@ -187,11 +187,12 @@ Determine the types of testing included in the project and NEW employer profile
 * Adding another sign in as employer button with an employer profile with name and company (Justin)
 * See list of applicants button (Catalina)
 * Employers will only see the jobs that they posted, replace apply button by see list of users button for employers
-* Continuous testing, system testing, and acceptance tests
+* End 2 End testing, to test the entire application before sending a PR
 * Understanding the role of integration testing  (Yasmine)
 * Unit and component testing with cypress (Yasmine)
 ### Next Steps: 
-* 
+* Add employer sign in button and employer profile
+* Employer browsing and student browsing (user permissions)
 ### Attendees: 
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa  
 ***
