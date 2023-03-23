@@ -11,7 +11,7 @@ Risks: A potential risk with this user story is if we encounter issues related t
 
 ### User story #2 : As a user I want to be able to see only what I am allowed to see because it depends from what I want to do on the website:
 
-Task #35:
+[Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35):
 - As an Employer I want to be able to see the job postings modification options and create buttons but not Apply buttons.
 - As a Student I want to be able to see the Apply button but not the Job postings modification options nor the create buttons.
 - Done in [Employer/Student user type + user permissions #35
