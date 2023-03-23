@@ -176,3 +176,22 @@ Task distribution and complete all user stories descriptions
 ### Attendees: 
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa  
 ***
+
+# Meeting (March 23rd, 2023): (1 hour)
+Meeting Type: Decision, Discussion
+### Meeting Goals:
+Determine the types of testing included in the project and NEW employer profile 
+### Agenda:
+* Adding Redux in order to send state changes to all other components
+* Move edit profile modal to profile button (Scott)
+* Adding another sign in as employer button with an employer profile with name and company (Justin)
+* See list of applicants button (Catalina)
+* Employers will only see the jobs that they posted, replace apply button by see list of users button for employers
+* Continuous testing, system testing, and acceptance tests
+* Understanding the role of integration testing  (Yasmine)
+* Unit and component testing with cypress (Yasmine)
+### Next Steps: 
+* 
+### Attendees: 
+Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa  
+***
