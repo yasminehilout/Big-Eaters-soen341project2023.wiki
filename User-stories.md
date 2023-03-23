@@ -9,8 +9,9 @@
 
 Risks: A potential risk with this user story is if we encounter issues related to code review if the code is repetitive. A solution for this possible encounter would be to refactor our css in order to make it as reusable as possible and avoid duplicate code.
 
-### As a user I want to be able to see only what I am allowed to see because it depends from what I want to do on the website:
+### User story #2 : As a user I want to be able to see only what I am allowed to see because it depends from what I want to do on the website:
 
+Task #35:
 - As an Employer I want to be able to see the job postings modification options and create buttons but not Apply buttons.
 - As a Student I want to be able to see the Apply button but not the Job postings modification options nor the create buttons.
 - Done in [Employer/Student user type + user permissions #35
