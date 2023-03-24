@@ -3,7 +3,7 @@
 Meeting Type: Discussion, Decision
 ### Meeting Goals:
 Understand, explore, and organize new GitHub repository for SOEN-341 project
-### Agenda: 
+### Topics Discussed: 
 * Explore GitHub. 
 * Create the first repository 
 * Create a skeleton README.
@@ -19,7 +19,7 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 Meeting Type: Discussion, Update
 ### Meeting Goals:
 Create and understand issues, milestones, pull requests and user stories, discuss technologies used
-### Agenda: 
+### Topics Discussed: 
 * Assign roles to each team member to allow each to have an understanding of the expectations that each member has for the project as per [README](https://github.com/yasminehilout/Big-Eaters-soen341project2023/blob/main/README.md) file
 * Create issues and milestones, where each milestone will be a sprint
 * Discuss what technologies will be used throughout, Firebase/React project (Artur)
@@ -34,7 +34,7 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 Meeting Type: Update, Decision
 ### Meeting Goals:
 Update user stories and assign each member tasks
-### Agenda:
+### Topics Discussed:
 * Discuss project specs
 * Divide tasks, [Sprint 1](https://github.com/users/yasminehilout/projects/2) task division (Artur)
 * README page has been updated [[Task #1]](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/1)
@@ -49,7 +49,7 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 Meeting Type: Discussion, Update
 ### Meeting Goals:
 * Provide progress updates and finalizations to project manager for sprint 1
-### Agenda:
+### Topics Discussed:
 * Discuss where all members are at with their parts
 * Clarification for how user story [Admin Account Creation](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/6) will be implemented (Scott)
 ### Next Steps: 
@@ -62,7 +62,7 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 Meeting Type: Discussion, Decision
 ### Meeting Goals:
 We discussed project deadlines and user stories for sprint 2.
-### Agenda:
+### Topics Discussed:
 * Divide tasks, [Sprint 2](https://github.com/users/yasminehilout/projects/4) task division (Artur)
 * Discussed project deadlines for each issue
 ### Next Steps:
@@ -75,7 +75,7 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 Meeting Type: Discussion, Decision
 ### Meeting Goals:
 Clarify some issues and elements of Sprint 2
-### Agenda:
+### Topics Discussed:
 * Update all members on Sprint 2 design changes - Changes to job postings (Yasmine) 
 * Demonstrate how CRUD system for job postings will function
 ### Next Steps: 
@@ -89,7 +89,7 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 Meeting Type: Discussion, Decision
 ### Meeting Goals:
 Design the interface + infrastructure for main page/secondary pages
-### Agenda:
+### Topics Discussed:
 * Create front-end design for main page
 * Each member assigned to issue will discuss how their assigned parts will function and look, to allow for planning of layout
 ### Next Steps: 
@@ -101,7 +101,7 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 Meeting Type: Discussion, Decision
 ### Meeting Goals:
 Updated the team on progress and made necessary adjustments for each workflow.
-### Agenda:
+### Topics Discussed:
 * Understand how we want [Student Profile Management Issue](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/23) to function (Justin)
 * Discuss the best option for [User Authentification](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) (Louis)
 ### Next Steps:
@@ -115,7 +115,7 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 Meeting Type: Update, Decision
 ### Meeting Goals:
 Added new task to finish for Sprint 2 after TA's suggestions.
-### Agenda:
+### Topics Discussed:
 * Add additional tasks to [Sprint 2](https://github.com/users/yasminehilout/projects/4) based on TA meeting
 ### Next Steps:
 * Follow-up meeting with all members for progress updates
@@ -127,7 +127,7 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 Meeting Type: Discussion, Decision
 ### Meeting Goals:
 Split the additional tasks per TA's suggestion, decide on final decision for front-end, and features we want worked on for Sprint 2
-### Agenda:
+### Topics Discussed:
 * Discuss additional features to be added in sprint 2
 * Review and finalize revision for front-end design (Scott and Catalina)
 ### Next Steps: 
@@ -139,7 +139,7 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 Meeting Type: Discussion, Update
 ### Meeting Goals:
 Finalize user stories' documentation, ensure core feature functionality, discuss possible additional features
-### Agenda:
+### Topics Discussed:
 * Update team on functionality of [Student Profile Management](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/23), [Add / Delete / Modify Job Postings](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16), and [Setup the user Authentication](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) (Justin, Yasmine, Louis, Artur)
 * Demonstrate the front-end UI design of the project (Catalina, Scott)
 * Discuss possible additional features for Sprint 2 or Sprint 3
@@ -154,7 +154,7 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 Meeting Type: Update
 ### Meeting Goals:
 Brainstorming new functionalities for Sprint 3
-### Agenda:
+### Topics Discussed:
 * Functionalities discussed: search bar, creating user types, changing behavior based on user types, integration tests we are going to do. 
 * Design new databases components which relates user ids to user types (Artur)
 ### Next Steps:
@@ -167,7 +167,7 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 Meeting Type: Decision, Update, Discussion
 ### Meeting Goals:
 Task distribution and complete all user stories descriptions
-### Agenda:
+### Topics Discussed:
 * Divide tasks, [Sprint 3](https://github.com/users/yasminehilout/projects/6) task division (Artur)
 * Complete user story descriptions
 ### Next Steps: 
@@ -181,7 +181,7 @@ Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald
 Meeting Type: Decision, Discussion
 ### Meeting Goals:
 Determine the types of testing included in the project and NEW employer profile 
-### Agenda:
+### Topics Discussed:
 * Adding Redux in order to send state changes to all other components
 * Move edit profile modal to profile button (Scott)
 * Adding another sign in as employer button with an employer profile with name and company (Justin)
