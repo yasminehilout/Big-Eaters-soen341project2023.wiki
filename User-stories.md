@@ -77,7 +77,7 @@
 - 3 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 3 point due to learning curve. Moreover the developer needs to set up the backend in firebase).
 
 ### Tasks for User Story #6:
-*[Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16)
 
 **Risk**: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
 
