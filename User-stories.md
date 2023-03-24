@@ -9,6 +9,7 @@
 
 ### Tasks for User Story #1:
 
+
 **Risks**: A potential risk with this user story is if we encounter issues related to code review if the code is repetitive. A solution for this possible encounter would be to refactor our css in order to make it as reusable as possible and avoid duplicate code.
 
 ### User story #2: As a user I want to be able to see only what I am allowed to see because it depends from what I want to do on the website:
@@ -39,6 +40,7 @@
 
 ### Tasks for User Story #3:
 
+
 **Risk**: This user story is very important due to its potential risks. The job postings will appear whether a user is or isn't signed in, making its functionality imperative as it functions our home page. This originates from the job posting component, making it a larger component than other. A possible countermeasure is to break down this component in order to improve testability and and reduce the risk of the whole application crashing.
 
 ### User Story #4: As a student I want to be able to create and modify my profile:
@@ -52,6 +54,7 @@
 
 ### Tasks for User Story #4:
 
+
 ### User Story #5: As a student I want to be able to apply to a job by pressing the Apply button because I want to send my information to the interested Employer
 - Apply button
 - Applications DB linking JP to Student
@@ -59,6 +62,7 @@
 - 3 points (This developer has knowledge in DB design so he will find an optimal design for Firebase to store multiple applicants in one job posting.
 
 ### Tasks for User Story #5:
+
 
 **Risk**: Redundancy and incorrect memory location. If the system is designed poorly, there will be a waste of already limited memory (free Firebase version). The database could be corrupted and the information would be flawed (wrong student for wrong job and vice-versa) making the website completely useless. There should be very careful care put in the DB design to make sure that the correct information is stored in the right job. 
 
@@ -73,6 +77,7 @@
 - 3 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 3 point due to learning curve. Moreover the developer needs to set up the backend in firebase).
 
 ### Tasks for User Story #6:
+*[Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16)
 
 **Risk**: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
 
@@ -82,6 +87,7 @@
 - 3 points (This task requires an overwrite of the main App page, and integration of a new dependency: React Web Hooks.)
 
 ### Tasks for User Story #7:
+
 
 **Risk**: Potential risk would be that the menu browsing would be corrupted and both pages would be corrupted. This needs careful planning and integration of the existing main page into webhooks, before starting a new page development
 
@@ -95,5 +101,6 @@
 - 3 points 
 
 ### Tasks for User Story #:
+
 
 **Risk**: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
