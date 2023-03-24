@@ -9,7 +9,7 @@
 
 ### Tasks for User Story #1:
 
-Risks: A potential risk with this user story is if we encounter issues related to code review if the code is repetitive. A solution for this possible encounter would be to refactor our css in order to make it as reusable as possible and avoid duplicate code.
+**Risks**: A potential risk with this user story is if we encounter issues related to code review if the code is repetitive. A solution for this possible encounter would be to refactor our css in order to make it as reusable as possible and avoid duplicate code.
 
 ### User story #2: As a user I want to be able to see only what I am allowed to see because it depends from what I want to do on the website:
 
@@ -24,7 +24,7 @@ Risks: A potential risk with this user story is if we encounter issues related t
 * [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/48)
 * [Task #4](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/50)
 
-Risk: If the code is faulty, there will be no visible buttons and this will create privacy issues. On the contrary there could also be no buttons making the system unusable.
+**Risk**: If the code is faulty, there will be no visible buttons and this will create privacy issues. On the contrary there could also be no buttons making the system unusable.
 
 ## As a Student
 
@@ -39,7 +39,7 @@ Risk: If the code is faulty, there will be no visible buttons and this will crea
 
 ### Tasks for User Story #3:
 
-Risk: This user story is very important due to its potential risks. The job postings will appear whether a user is or isn't signed in, making its functionality imperative as it functions our home page. This originates from the job posting component, making it a larger component than other. A possible countermeasure is to break down this component in order to improve testability and and reduce the risk of the whole application crashing.
+**Risk**: This user story is very important due to its potential risks. The job postings will appear whether a user is or isn't signed in, making its functionality imperative as it functions our home page. This originates from the job posting component, making it a larger component than other. A possible countermeasure is to break down this component in order to improve testability and and reduce the risk of the whole application crashing.
 
 ### User Story #4: As a student I want to be able to create and modify my profile:
 - Profile Information Editing and Saving
@@ -60,7 +60,7 @@ Risk: This user story is very important due to its potential risks. The job post
 
 ### Tasks for User Story #5:
 
-Risk: Redundancy and incorrect memory location. If the system is designed poorly, there will be a waste of already limited memory (free Firebase version). The database could be corrupted and the information would be flawed (wrong student for wrong job and vice-versa) making the website completely useless. There should be very careful care put in the DB design to make sure that the correct information is stored in the right job. 
+**Risk**: Redundancy and incorrect memory location. If the system is designed poorly, there will be a waste of already limited memory (free Firebase version). The database could be corrupted and the information would be flawed (wrong student for wrong job and vice-versa) making the website completely useless. There should be very careful care put in the DB design to make sure that the correct information is stored in the right job. 
 
 
 ## As an Employer
@@ -74,7 +74,7 @@ Risk: Redundancy and incorrect memory location. If the system is designed poorly
 
 ### Tasks for User Story #6:
 
-Risk: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
+**Risk**: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
 
 ### User Story #7: As an Employer I want to be able to see all the applicants to my job postings in a separate menu to not be confused with the info on the main menu.
 - Separate menu button that leads to a separate page.
@@ -83,7 +83,7 @@ Risk: Potential risk would be that the data is mapped incorrectly or that there 
 
 ### Tasks for User Story #7:
 
-Risk: Potential risk would be that the menu browsing would be corrupted and both pages would be corrupted. This needs careful planning and integration of the existing main page into webhooks, before starting a new page development
+**Risk**: Potential risk would be that the menu browsing would be corrupted and both pages would be corrupted. This needs careful planning and integration of the existing main page into webhooks, before starting a new page development
 
 ## As an Admin
 
@@ -96,4 +96,4 @@ Risk: Potential risk would be that the menu browsing would be corrupted and both
 
 ### Tasks for User Story #:
 
-Risk: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
+**Risk**: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
