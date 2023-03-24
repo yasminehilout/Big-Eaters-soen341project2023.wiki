@@ -68,3 +68,25 @@ Risk: Potential risk would be that the data is mapped incorrectly or that there 
 - 3 points (This task requires an overwrite of the main App page, and integration of a new dependency: React Web Hooks.)
 
 Risk: Potential risk would be that the menu browsing would be corrupted and both pages would be corrupted. This needs careful planning and integration of the existing main page into webhooks, before starting a new page development
+
+
+
+
+
+## As an Admin
+
+### As an Admin I want to be able to edit and remove users and job postings.
+- Remove Job Postings
+- Edit Job Postings
+- Remove Users
+- Edit Users
+- 3 points 
+
+Risk: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
+
+### As an Employer I want to be able to see all the applicants to my job postings in a separate menu to not be confused with the info on the main menu.
+- Separate menu button that leads to a separate page.
+- Done in [Employer Applicants Menu #34](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/34)
+- 3 points (This task requires an overwrite of the main App page, and integration of a new dependency: React Web Hooks.)
+
+Risk: Potential risk would be that the menu browsing would be corrupted and both pages would be corrupted. This needs careful planning and integration of the existing main page into webhooks, before starting a new page development
