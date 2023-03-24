@@ -89,7 +89,7 @@
 - 3 points (This task requires an overwrite of the main App page, and integration of a new dependency: React Web Hooks.)
 
 ### Tasks for User Story #7:
-
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/34)
 
 **Risk**: Potential risk would be that the menu browsing would be corrupted and both pages would be corrupted. This needs careful planning and integration of the existing main page into webhooks, before starting a new page development
 
@@ -102,7 +102,9 @@
 - Edit Users
 - 3 points 
 
-### Tasks for User Story #:
-
+### Tasks for User Story #8:
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/52)
+* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/53)
+* [Task 3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/55)
 
 **Risk**: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
