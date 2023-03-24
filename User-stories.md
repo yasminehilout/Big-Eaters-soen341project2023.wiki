@@ -8,7 +8,8 @@
 - 3 points (We assign 3 points for this task given that the developer has worked with HTML and css previously and needs to develop the majority of the css for the job postings page).
 
 ### Tasks for User Story #1:
-
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/17)
+* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/18)
 
 **Risks**: A potential risk with this user story is if we encounter issues related to code review if the code is repetitive. A solution for this possible encounter would be to refactor our css in order to make it as reusable as possible and avoid duplicate code.
 
@@ -39,7 +40,7 @@
 - (Extra) Ability to use the search bar (filtering by name)
 
 ### Tasks for User Story #3:
-
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15)
 
 **Risk**: This user story is very important due to its potential risks. The job postings will appear whether a user is or isn't signed in, making its functionality imperative as it functions our home page. This originates from the job posting component, making it a larger component than other. A possible countermeasure is to break down this component in order to improve testability and and reduce the risk of the whole application crashing.
 
@@ -53,7 +54,8 @@
 - 4 points (this developer has no previous React Experience and this task will challenge him to use components inside a Modal).
 
 ### Tasks for User Story #4:
-
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/23)
+* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/31)
 
 ### User Story #5: As a student I want to be able to apply to a job by pressing the Apply button because I want to send my information to the interested Employer
 - Apply button
@@ -62,7 +64,7 @@
 - 3 points (This developer has knowledge in DB design so he will find an optimal design for Firebase to store multiple applicants in one job posting.
 
 ### Tasks for User Story #5:
-
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/33)
 
 **Risk**: Redundancy and incorrect memory location. If the system is designed poorly, there will be a waste of already limited memory (free Firebase version). The database could be corrupted and the information would be flawed (wrong student for wrong job and vice-versa) making the website completely useless. There should be very careful care put in the DB design to make sure that the correct information is stored in the right job. 
 
