@@ -182,10 +182,10 @@ Meeting Type: Decision, Discussion
 ### Meeting Goals:
 Determine the types of testing included in the project and NEW employer profile 
 ### Topics Discussed:
-* Adding Redux in order to send state changes to all other components
+* Adding Redux in order to send state changes to all other components, to ensure correct components are displayed to each user type
 * Move edit profile modal to profile button (Scott)
-* Adding another sign in as employer button with an employer profile with name and company (Justin)
-* See list of applicants button (Catalina)
+* Adding another sign in as employer button with an employer profile with name and company, create new profile on first sign in (Justin)
+* See list of applicants button for employers (Catalina)
 * Employers will only see the jobs that they posted, replace apply button by see list of users button for employers
 * End 2 End testing, to test the entire application before sending a PR
 * Understanding the role of integration testing  (Yasmine)
@@ -193,6 +193,7 @@ Determine the types of testing included in the project and NEW employer profile
 ### Next Steps: 
 * Add employer sign in button and employer profile
 * Employer browsing and student browsing (user permissions)
+* Brainstorm additional features for sprint 4
 ### Attendees: 
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa  
 ***
