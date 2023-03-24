@@ -16,7 +16,7 @@ Risks: A potential risk with this user story is if we encounter issues related t
 - Done in [Employer/Student user type + user permissions #35](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35)
 - 3 points (This task requires understanding of the entire project code to understand where to write permissions).
 
-# Tasks for User Story #2:
+### Tasks for User Story #2:
 * [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35)
 * [Task #2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/47)
 * [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/48)
