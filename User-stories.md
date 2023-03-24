@@ -1,6 +1,6 @@
 ## As a User
 
-### User Story #1 As a user I want the user interface to be intuitive and aesthetically pleasing.
+### User Story #1: As a user I want the user interface to be intuitive and aesthetically pleasing.
 - Material UI inspired buttons and text input [Stylize Navbar](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/17) 
 - 3 points (We assign 3 points for this task as the developer working on this task has had no previous experience with css, hence make the task more complicated).
 
@@ -9,7 +9,7 @@
 
 Risks: A potential risk with this user story is if we encounter issues related to code review if the code is repetitive. A solution for this possible encounter would be to refactor our css in order to make it as reusable as possible and avoid duplicate code.
 
-### User story #2 : As a user I want to be able to see only what I am allowed to see because it depends from what I want to do on the website:
+### User story #2: As a user I want to be able to see only what I am allowed to see because it depends from what I want to do on the website:
 
 [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35):
 - As an Employer I want to be able to see the job postings modification options and create buttons but not Apply buttons.
@@ -22,7 +22,7 @@ Risk: If the code is faulty, there will be no visible buttons and this will crea
 
 ## As a Student
 
-### User Story #3 As a student I want to be able to browse job postings:
+### User Story #3: As a student I want to be able to browse job postings:
 - Sign-in / Register [Setup the user authentication](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) .
 - 3 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 3 point due to learning curve).
 
@@ -33,7 +33,7 @@ Risk: If the code is faulty, there will be no visible buttons and this will crea
 
 Risk: This user story is very important due to its potential risks. The job postings will appear whether a user is or isn't signed in, making its functionality imperative as it functions our home page. This originates from the job posting component, making it a larger component than other. A possible countermeasure is to break down this component in order to improve testability and and reduce the risk of the whole application crashing.
 
-### User Story #4 As a student I want to be able to create and modify my profile:
+### User Story #4: As a student I want to be able to create and modify my profile:
 - Profile Information Editing and Saving
 - Ability to submit pdf for Resume/CV 
 - All are completed in [Create Profile](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/23) 
@@ -42,7 +42,7 @@ Risk: This user story is very important due to its potential risks. The job post
 **Extra:** Profile editing page should be a popup (modal) for more pleasant UX. [User Edit Profile Menu Modal #31](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/31).
 - 4 points (this developer has no previous React Experience and this task will challenge him to use components inside a Modal).
 
-### User Story #5 As a student I want to be able to apply to a job by pressing the Apply button because I want to send my information to the interested Employer
+### User Story #5: As a student I want to be able to apply to a job by pressing the Apply button because I want to send my information to the interested Employer
 - Apply button
 - Applications DB linking JP to Student
 - Done in [Application System for Students #33](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/33)
@@ -53,7 +53,7 @@ Risk: Redundancy and incorrect memory location. If the system is designed poorly
 
 ## As an Employer
 
-### User Story #6 As an Employer I want to be able to create and modify the job postings.
+### User Story #6: As an Employer I want to be able to create and modify the job postings.
 - Add Job Postings
 - Remove Job Postings
 - Edit Job Postings
@@ -62,7 +62,7 @@ Risk: Redundancy and incorrect memory location. If the system is designed poorly
 
 Risk: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
 
-### User Story #7 As an Employer I want to be able to see all the applicants to my job postings in a separate menu to not be confused with the info on the main menu.
+### User Story #7: As an Employer I want to be able to see all the applicants to my job postings in a separate menu to not be confused with the info on the main menu.
 - Separate menu button that leads to a separate page.
 - Done in [Employer Applicants Menu #34](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/34)
 - 3 points (This task requires an overwrite of the main App page, and integration of a new dependency: React Web Hooks.)
@@ -71,7 +71,7 @@ Risk: Potential risk would be that the menu browsing would be corrupted and both
 
 ## As an Admin
 
-### User Story #8 As an Admin I want to be able to edit and remove users and job postings.
+### User Story #8: As an Admin I want to be able to edit and remove users and job postings.
 - Remove Job Postings
 - Edit Job Postings
 - Remove Users
