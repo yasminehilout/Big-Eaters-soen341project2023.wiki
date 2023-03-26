@@ -128,3 +128,6 @@
 * [Task #5](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/66)
 * [Task #6](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/67)
 * [Task #7](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/68)
+
+
+**Risk**: Potential risk would be that the tests are written in such a way that it would fail even if the code is valid. This would cause a severe slow down of production.
