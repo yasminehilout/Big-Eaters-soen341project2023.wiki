@@ -108,3 +108,23 @@
 * [Task 3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/55)
 
 **Risk**: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
+
+## As a Developer
+
+### User Story #9: As a Developer I would like to be able to test my software at each new integration because I want to continuously insure the validity of my code.
+
+### Tasks for User Story #9:
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/32)
+
+**Risk**: Potential risk would be that the tests are written in such a way that it would fail even if the code is valid. This would cause a severe slow down of production.
+
+### User Story #10: As a Web Developer I would like to be able to test each of my Components' performance individually because to assess 
+
+### Tasks for User Story #10:
+* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/59)
+* [Task #2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/63)
+* [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/64)
+* [Task #4](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/65)
+* [Task #5](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/66)
+* [Task #6](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/67)
+* [Task #7](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/68)
