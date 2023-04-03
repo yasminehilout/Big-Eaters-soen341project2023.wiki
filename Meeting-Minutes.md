@@ -197,3 +197,19 @@ Determine the types of testing included in the project and NEW employer profile
 ### Attendees: 
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa  
 ***
+
+# Meeting (April 3rd, 2023): (30 hour)
+Meeting Type: Decision, Discussion, Update
+### Meeting Goals:
+Discuss tasks for sprint 4, update of where everyone is at
+### Topics Discussed:
+* Admin user type must be created allowing the admin to add, remove, update, user account and data (Justin and Louis)
+* Went over the sprint 4 requirements, ideas like search bar for extra feature
+* Continuous integration and unit testing using cypress
+* Testing vs Bug Finding in code, question to ask the professor.
+### Next Steps: 
+* Discuss what extra features should be included in the final sprint
+* Finalize task distribution
+### Attendees: 
+Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa  
+***
