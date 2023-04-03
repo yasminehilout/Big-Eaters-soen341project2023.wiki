@@ -28,6 +28,19 @@
 
 **Risk**: If the code is faulty, there will be no visible buttons and this will create privacy issues. On the contrary there could also be no buttons making the system unusable.
 
+### User Story #11: As a user I want to be able to use a search bar to filter my searches so I can find jobs faster
+- Textfield input
+- Change the website state
+### Tasks for User Story #2:
+* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/76)
+
+**Risk**: Some potential issues that could arise during the development of a search bar for a job browsing website include:
+
+- Difficulty in implementing accurate search algorithms to match user queries with relevant job postings
+- Balancing search speed with accuracy to provide a seamless user experience
+- Ensuring the search bar is compatible with different devices and screen sizes.
+
+
 ## As a Student
 
 ### User Story #3: As a student I want to be able to browse job postings:
