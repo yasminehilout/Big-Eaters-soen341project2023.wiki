@@ -163,7 +163,7 @@ Brainstorming new functionalities for Sprint 3
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa 
 ***
 
-# Meeting (March 9th, 2023): (1 hour)
+# Meeting (March 14th, 2023): (1 hour)
 Meeting Type: Decision, Update, Discussion
 ### Meeting Goals:
 Task distribution and complete all user stories descriptions
