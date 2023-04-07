@@ -198,7 +198,7 @@ Determine the types of testing included in the project and NEW employer profile
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa  
 ***
 
-# Meeting (April 3rd, 2023): (30 hour)
+# Meeting (April 3rd, 2023): (30 minutes)
 Meeting Type: Decision, Discussion, Update
 ### Meeting Goals:
 Discuss tasks for sprint 4, update of where everyone is at
@@ -210,6 +210,18 @@ Discuss tasks for sprint 4, update of where everyone is at
 ### Next Steps: 
 * Discuss what extra features should be included in the final sprint
 * Finalize task distribution
+### Attendees: 
+Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa  
+***
+
+# Meeting (April 7th, 2023): (1 hour)
+Meeting Type: Decision, Discussion, Update
+### Meeting Goals:
+Task Distribution and Project Update 
+### Topics Discussed:
+* 
+### Next Steps: 
+* 
 ### Attendees: 
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa  
 ***
