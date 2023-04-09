@@ -128,6 +128,7 @@
 
 ### Tasks for User Story #9:
 * [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/32) - Continuous Integration (1 Points)
+* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/78) - Continuous Integration (3 Points)
 
 **Risk**: Potential risk would be that the tests are written in such a way that it would fail even if the code is valid. This would cause a severe slow down of production.
 
