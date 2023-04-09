@@ -8,8 +8,8 @@
 - 3 points (We assign 3 points for this task given that the developer has worked with HTML and css previously and needs to develop the majority of the css for the job postings page).
 
 ### Tasks for User Story #1:
-* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/17) - Stylize Navbar (Points)
-* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/18) - Stylize the Job Postings page (Points)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/17) - Stylize Navbar (1 Points)
+* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/18) - Stylize the Job Postings page (1 Points)
 
 **Risks**: A potential risk with this user story is if we encounter issues related to code review if the code is repetitive. A solution for this possible encounter would be to refactor our css in order to make it as reusable as possible and avoid duplicate code.
 
@@ -21,10 +21,10 @@
 - 3 points (This task requires understanding of the entire project code to understand where to write permissions).
 
 ### Tasks for User Story #2:
-* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35) - Employer/Student user type (Points)
-* [Task #2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/47) - User Permissions (Points)
-* [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/48) - Two separate Log-in Buttons for Employer and Student (Points)
-* [Task #4](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/50) -  Utilize Redux to transfer user states across components (Points)
+* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35) - Employer/Student user type (1 Points)
+* [Task #2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/47) - User Permissions (2 Points)
+* [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/48) - Two separate Log-in Buttons for Employer and Student (2 Points)
+* [Task #4](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/50) -  Utilize Redux to transfer user states across components (4 Points)
 
 **Risk**: If the code is faulty, there will be no visible buttons and this will create privacy issues. On the contrary there could also be no buttons making the system unusable.
 
@@ -32,7 +32,7 @@
 - Textfield input
 - Change the website state
 ### Tasks for User Story #11:
-* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/76) - Integrate a functioning Search bar (Points)
+* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/76) - Integrate a functioning Search bar (1 Points)
 
 **Risk**: Some potential issues that could arise during the development of a search bar for a job browsing website include:
 
@@ -53,7 +53,7 @@
 - (Extra) Ability to use the search bar (filtering by name)
 
 ### Tasks for User Story #3:
-* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) - Setup the user authentication (Points)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) - Setup the user authentication (3 Points)
 
 **Risk**: This user story is very important due to its potential risks. The job postings will appear whether a user is or isn't signed in, making its functionality imperative as it functions our home page. This originates from the job posting component, making it a larger component than other. A possible countermeasure is to break down this component in order to improve testability and and reduce the risk of the whole application crashing.
 
@@ -67,8 +67,8 @@
 - 4 points (this developer has no previous React Experience and this task will challenge him to use components inside a Modal).
 
 ### Tasks for User Story #4:
-* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/23) - Student Profile Management (Points)
-* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/31) - User Edit Profile Menu Modal (Points)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/23) - Student Profile Management (5 Points)
+* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/31) - User Edit Profile Menu Modal (3 Points)
 
 ### User Story #5: As a student I want to be able to apply to a job by pressing the Apply button because I want to send my information to the interested Employer
 - Apply button
@@ -77,7 +77,7 @@
 - 3 points (This developer has knowledge in DB design so he will find an optimal design for Firebase to store multiple applicants in one job posting.
 
 ### Tasks for User Story #5:
-* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/33) - Application System for Students (Points)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/33) - Application System for Students (2 Points)
 
 **Risk**: Redundancy and incorrect memory location. If the system is designed poorly, there will be a waste of already limited memory (free Firebase version). The database could be corrupted and the information would be flawed (wrong student for wrong job and vice-versa) making the website completely useless. There should be very careful care put in the DB design to make sure that the correct information is stored in the right job. 
 
@@ -92,7 +92,7 @@
 - 3 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 3 point due to learning curve. Moreover the developer needs to set up the backend in firebase).
 
 ### Tasks for User Story #6:
-* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16) - Add / Delete / Modify Job Postings (Points)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16) - Add / Delete / Modify Job Postings (2 Points)
 
 **Risk**: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
 
@@ -102,7 +102,7 @@
 - 3 points (This task requires an overwrite of the main App page, and integration of a new dependency: React Web Hooks.)
 
 ### Tasks for User Story #7:
-* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/34) - Employer Applicants Menu (Points)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/34) - Employer Applicants Menu (3 Points)
 
 **Risk**: Potential risk would be that the menu browsing would be corrupted and both pages would be corrupted. This needs careful planning and integration of the existing main page into webhooks, before starting a new page development
 
@@ -116,9 +116,9 @@
 - 3 points 
 
 ### Tasks for User Story #8:
-* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/52) - Admin user profile (Points)
-* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/53) - Admin profile delete functionality (Points)
-* [Task 3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/55) - Admin job posting edit and delete (Points)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/52) - Admin user profile (3 Points)
+* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/53) - Admin profile delete functionality (1 Points)
+* [Task 3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/55) - Admin job posting edit and delete (1 Points)
 
 **Risk**: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
 
@@ -127,20 +127,20 @@
 ### User Story #9: As a Developer I would like to be able to test my software at each new integration because I want to continuously insure the validity of my code.
 
 ### Tasks for User Story #9:
-* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/32) - Continuous Integration (Points)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/32) - Continuous Integration (1 Points)
 
 **Risk**: Potential risk would be that the tests are written in such a way that it would fail even if the code is valid. This would cause a severe slow down of production.
 
 ### User Story #10: As a Web Developer I would like to be able to test each of my Components' performance individually because to assess 
 
 ### Tasks for User Story #10:
-* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/59) - UAT-1 Authentication Component TESTING (Points)
-* [Task #2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/63) - UAT-2 NavBar TESTING (Points)
-* [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/64) - UAT-3 StudentProfile TESTING (Points)
-* [Task #4](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/65) - UAT-4 LogoutMenu TESTING (Points)
-* [Task #5](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/66) - UAT-5 ProfileMenu TESTING (Points)
-* [Task #6](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/67) - UAT-6 LoginMenu TESTING (Points)
-* [Task #7](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/68) - UAT-7 Browsing TESTING (Points)
+* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/59) - UAT-1 Authentication Component TESTING (1 Points)
+* [Task #2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/63) - UAT-2 NavBar TESTING (3 Points)
+* [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/64) - UAT-3 StudentProfile TESTING (3 Points)
+* [Task #4](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/65) - UAT-4 LogoutMenu TESTING (3 Points)
+* [Task #5](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/66) - UAT-5 ProfileMenu TESTING (3 Points)
+* [Task #6](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/67) - UAT-6 LoginMenu TESTING (3 Points)
+* [Task #7](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/68) - UAT-7 Browsing TESTING (3 Points)
 
 
 **Risk**: Potential risk would be that the tests are written in such a way that it would fail even if the code is valid. This would cause a severe slow down of production.
