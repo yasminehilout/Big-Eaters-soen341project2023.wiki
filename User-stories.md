@@ -128,7 +128,7 @@
 
 ### Tasks for User Story #9:
 * [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/32) - Continuous Integration (1 Points)
-* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/78) - Continuous Integration (3 Points)
+* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/78) - Continuous Integration with CircleCI (3 Points)
 
 **Risk**: Potential risk would be that the tests are written in such a way that it would fail even if the code is valid. This would cause a severe slow down of production.
 
@@ -145,3 +145,12 @@
 
 
 **Risk**: Potential risk would be that the tests are written in such a way that it would fail even if the code is valid. This would cause a severe slow down of production.
+
+### User Story #11: As a Web Developer I would like to be able to test each of my Components' performance individually because to assess 
+
+### Tasks for User Story #11:
+* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/81) - Integrate Code Coverage (3 points)
+
+
+**Risk**: While code coverage is an important metric to measure the quality of tests, over-reliance on coverage can sometimes lead to developers writing tests that only aim to satisfy coverage thresholds, rather than effectively testing the functionality of the code. Additionally, prioritizing coverage above other important factors such as usability, performance, and security can result in a myopic focus on code coverage at the expense of other critical development considerations.
+
