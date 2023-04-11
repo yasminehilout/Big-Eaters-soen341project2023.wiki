@@ -117,8 +117,8 @@
 
 ### Tasks for User Story #8:
 * [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/52) - Admin user profile (3 Points)
-* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/53) - Admin profile delete functionality (1 Points)
-* [Task 3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/55) - Admin job posting edit and delete (1 Points)
+* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/53) - Admin profile delete functionality (2 Points)
+* [Task 3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/55) - Admin job posting edit and delete (2 Points)
 
 **Risk**: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
 
