@@ -84,7 +84,7 @@
 
 ## As an Employer
 
-### User Story #6: As an Employer I want to be able to create and modify the job postings.
+### User Story #6: As an Employer I want to be able to create and modify my job postings.
 - Add Job Postings
 - Remove Job Postings
 - Edit Job Postings
