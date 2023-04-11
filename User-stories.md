@@ -106,6 +106,17 @@
 
 **Risk**: Potential risk would be that the menu browsing would be corrupted and both pages would be corrupted. This needs careful planning and integration of the existing main page into webhooks, before starting a new page development
 
+### User Story #13: As an Employer I want to be able to edit my personal profile.
+- Profile Information Editing and Saving
+- Ability to submit company image in profile 
+- 3 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 3 point due to learning curve.).
+
+### Tasks for User Story #13:
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/85) - Employer Profile Creation (3 Points)
+* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/86) - Updated Employer Profile Fields (2 Points)
+
+**Risk**: Potential risk would be that the menu browsing would be corrupted and both pages would be corrupted. This needs careful planning and integration of the existing main page into webhooks, before starting a new page development
+
 ## As an Admin
 
 ### User Story #8: As an Admin I want to be able to edit and remove users and job postings.
@@ -148,7 +159,7 @@
 
 ### User Story #11: As a Web Developer I would like to be able to test each of my Components' performance individually because to assess 
 
-### Tasks for User Story #11:
+### Tasks for User Story #12:
 * [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/81) - Integrate Code Coverage (3 points)
 
 
