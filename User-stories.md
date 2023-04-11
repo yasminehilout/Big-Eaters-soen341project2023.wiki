@@ -115,8 +115,6 @@
 * [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/85) - Employer Profile Creation (3 Points)
 * [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/86) - Updated Employer Profile Fields (2 Points)
 
-**Risk**: Potential risk would be that the menu browsing would be corrupted and both pages would be corrupted. This needs careful planning and integration of the existing main page into webhooks, before starting a new page development
-
 ## As an Admin
 
 ### User Story #8: As an Admin I want to be able to edit and remove users and job postings.
