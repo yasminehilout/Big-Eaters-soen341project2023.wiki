@@ -214,14 +214,17 @@ Discuss tasks for sprint 4, update of where everyone is at
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa  
 ***
 
-# Meeting (April 7th, 2023): (1 hour)
+# Meeting (April 10th, 2023): (1 hour)
 Meeting Type: Decision, Discussion, Update
 ### Meeting Goals:
 Task Distribution and Project Update 
 ### Topics Discussed:
-* 
+* Task distribution finalized
+* Search bar as additional feature
+* Presentation discussion, getting everyone acquainted with the presentation's guidelines
 ### Next Steps: 
-* 
+* Finalize the last features of the project
+* Prepare/create presentation
 ### Attendees: 
 Artur Gubaidullin, Yasmine Hilout, Justin Cheng, Louis Villemure, Scott McDonald, Catalina Tipa  
 ***
