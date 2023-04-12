@@ -148,10 +148,10 @@
 * [Task #5](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/66) - UAT-5 EmployerProfile TESTING (3 Points)
 * [Task #6](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/67) - UAT-6 LoginMenu TESTING (3 Points)
 * [Task #7](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/68) - UAT-7 Browsing TESTING (3 Points)
-* [Task #8] - UAT-8 Application unit TESTING (3 points)
-* [Task #9] - UAT-9 Index unit TESTING (3 points)
-* [Task #10] - UAT-10 NotificationsButton unit TESTING (3 points)
-* [Task #11] - UAT-11 UploadFile unit TESTING (3 points)
+* [Task #8] - UAT-8 Application TESTING (3 points)
+* [Task #9] - UAT-9 Index TESTING (3 points)
+* [Task #10] - UAT-10 NotificationsButton TESTING (3 points)
+* [Task #11] - UAT-11 UploadFile TESTING (3 points)
 
 
 **Risk**: Potential risk would be that the tests are written in such a way that it would fail even if the code is valid. This would cause a severe slow down of production.
