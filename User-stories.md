@@ -18,10 +18,9 @@
 - As an Employer I want to be able to see the job postings modification options and create buttons but not Apply buttons.
 - As a Student I want to be able to see the Apply button but not the Job postings modification options nor the create buttons.
 - Done in [Employer/Student user type + user permissions #35](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35)
-- 3 points (This task requires understanding of the entire project code to understand where to write permissions).
 
 ### Tasks for User Story #2:
-* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35) - User Permissions (2 Points)
+* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35) - User Permissions (3 Points)
 * [Task #2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/48) - Two separate Log-in Buttons for Employer and Student (2 Points)
 * [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/50) -  Utilize Redux to transfer user states across components (4 Points)
 
@@ -44,7 +43,7 @@
 
 ### User Story #3: As a student I want to be able to browse job postings:
 - Sign-in / Register [Setup the user authentication + Create Nav bar](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) .
-- 4 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 4 point due to learning curve).
+- 5 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 5 point due to learning curve).
 
 - Generate a list of job postings from database. [Add / Delete / Modify Job Postings](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16) .
 - 0 point (This task is simple given that any user accessing our app will first be brought to the job browsing page. The authorization will affect whether a user can or can’t apply to a job).
@@ -52,7 +51,7 @@
 - (Extra) Ability to use the search bar (filtering by name)
 
 ### Tasks for User Story #3:
-* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) - Setup the user authentication + Create Nav bar (4 Points)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) - Setup the user authentication + Create Nav bar (5 Points)
 
 **Risk**: This user story is very important due to its potential risks. The job postings will appear whether a user is or isn't signed in, making its functionality imperative as it functions our home page. This originates from the job posting component, making it a larger component than other. A possible countermeasure is to break down this component in order to improve testability and and reduce the risk of the whole application crashing.
 
