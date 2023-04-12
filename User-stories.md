@@ -21,10 +21,9 @@
 - 3 points (This task requires understanding of the entire project code to understand where to write permissions).
 
 ### Tasks for User Story #2:
-* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35) - Employer/Student user type (1 Points)
-* [Task #2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/47) - User Permissions (2 Points)
-* [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/48) - Two separate Log-in Buttons for Employer and Student (2 Points)
-* [Task #4](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/50) -  Utilize Redux to transfer user states across components (4 Points)
+* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/47) - User Permissions (2 Points)
+* [Task #2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/48) - Two separate Log-in Buttons for Employer and Student (2 Points)
+* [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/50) -  Utilize Redux to transfer user states across components (4 Points)
 
 **Risk**: If the code is faulty, there will be no visible buttons and this will create privacy issues. On the contrary there could also be no buttons making the system unusable.
 
