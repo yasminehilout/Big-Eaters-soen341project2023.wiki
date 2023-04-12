@@ -21,7 +21,7 @@
 - 3 points (This task requires understanding of the entire project code to understand where to write permissions).
 
 ### Tasks for User Story #2:
-* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/47) - User Permissions (2 Points)
+* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35) - User Permissions (2 Points)
 * [Task #2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/48) - Two separate Log-in Buttons for Employer and Student (2 Points)
 * [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/50) -  Utilize Redux to transfer user states across components (4 Points)
 
