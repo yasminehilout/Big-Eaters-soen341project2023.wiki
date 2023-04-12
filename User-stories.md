@@ -145,7 +145,7 @@
 * [Task #2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/63) - UAT-2 NavBar TESTING (3 Points)
 * [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/64) - UAT-3 StudentProfile TESTING (3 Points)
 * [Task #4](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/65) - UAT-4 LogoutMenu TESTING (3 Points)
-* [Task #5](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/66) - UAT-5 ProfileMenu TESTING (3 Points)
+* [Task #5](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/66) - UAT-5 EmployerProfile TESTING (3 Points)
 * [Task #6](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/67) - UAT-6 LoginMenu TESTING (3 Points)
 * [Task #7](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/68) - UAT-7 Browsing TESTING (3 Points)
 
