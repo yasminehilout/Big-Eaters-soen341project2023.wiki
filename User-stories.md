@@ -22,7 +22,7 @@
 ### Tasks for User Story #2:
 * [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35) - User Permissions (3 Points)
 * [Task #2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/48) - Two separate Log-in Buttons for Employer and Student (2 Points)
-* [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/50) -  Utilize Redux to transfer user states across components (4 Points)
+* [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/50) - Utilize Redux to transfer user states across components (4 Points)
 
 **Risk**: If the code is faulty, there will be no visible buttons and this will create privacy issues. On the contrary there could also be no buttons making the system unusable.
 
@@ -30,7 +30,7 @@
 - Textfield input
 - Change the website state
 ### Tasks for User Story #11:
-* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/76) - Integrate a functioning Search bar (1 Points)
+* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/76) - Integrate a functioning Search bar (2 Points)
 
 **Risk**: Some potential issues that could arise during the development of a search bar for a job browsing website include:
 
@@ -45,7 +45,7 @@
 - Sign-in / Register [Setup the user authentication + Create Nav bar](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) .
 - 5 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 5 point due to learning curve).
 
-- Generate a list of job postings from database. [Add / Delete / Modify Job Postings](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16) .
+- Generate a list of job postings from database. [Add / Delete / Modify Job Postings](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16).
 - 0 point (This task is simple given that any user accessing our app will first be brought to the job browsing page. The authorization will affect whether a user can or can’t apply to a job).
 
 - (Extra) Ability to use the search bar (filtering by name)
