@@ -43,7 +43,7 @@
 ## As a Student
 
 ### User Story #3: As a student I want to be able to browse job postings:
-- Sign-in / Register [Setup the user authentication](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) .
+- Sign-in / Register [Setup the user authentication + Create Nav bar](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) .
 - 3 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 3 point due to learning curve).
 
 - Generate a list of job postings from database. [Add / Delete / Modify Job Postings](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16) .
@@ -52,7 +52,7 @@
 - (Extra) Ability to use the search bar (filtering by name)
 
 ### Tasks for User Story #3:
-* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) - Setup the user authentication (3 Points)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) - Setup the user authentication + Create Nav bar (3 Points)
 
 **Risk**: This user story is very important due to its potential risks. The job postings will appear whether a user is or isn't signed in, making its functionality imperative as it functions our home page. This originates from the job posting component, making it a larger component than other. A possible countermeasure is to break down this component in order to improve testability and and reduce the risk of the whole application crashing.
 
