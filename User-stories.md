@@ -118,15 +118,14 @@
 
 ### User Story #8: As an Admin I want to be able to edit and remove users and job postings.
 - Remove Job Postings
-- Edit Job Postings
 - Remove Users
 - Edit Users
-- 3 points 
 
 ### Tasks for User Story #8:
 * [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/52) - Admin user profile (3 Points)
 * [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/53) - Admin profile delete functionality (2 Points)
 * [Task 3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/55) - Admin job posting edit and delete (2 Points)
+* [Task 4](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/87) - Set / Change Admin Status (2 Points)
 
 **Risk**: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
 
