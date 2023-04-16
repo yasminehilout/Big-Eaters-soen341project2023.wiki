@@ -157,9 +157,9 @@
 
 **Risk**: Potential risk would be that the tests are written in such a way that it would fail even if the code is valid. This would cause a severe slow down of production.
 
-### User Story #11: As a Web Developer I would like to be able assess the code coverage of my Components' tests because I want to cover at least 60%
+### User Story #12: As a Web Developer I would like to be able assess the code coverage of my Components' tests because I want to cover at least 60%
 
-### Tasks for User Story #11:
+### Tasks for User Story #12:
 * [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/81) - Integrate Code Coverage (3 points)
 
 
