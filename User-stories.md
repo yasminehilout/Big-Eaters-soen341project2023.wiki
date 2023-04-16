@@ -10,6 +10,7 @@
 ### Tasks for User Story #1:
 * [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/17) - Stylize Navbar (1 Points)
 * [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/18) - Stylize the Job Postings page (1 Points)
+* [Task 3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/74) - Stylize the Job Postings page (1 Points)
 
 **Risks**: A potential risk with this user story is if we encounter issues related to code review if the code is repetitive. A solution for this possible encounter would be to refactor our css in order to make it as reusable as possible and avoid duplicate code.
 
@@ -30,7 +31,7 @@
 - Textfield input
 - Change the website state
 ### Tasks for User Story #11:
-* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/76) - Integrate a functioning Search bar (2 Points)
+* [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/76) - Integrate a functioning Search bar (3 Points)
 
 **Risk**: Some potential issues that could arise during the development of a search bar for a job browsing website include:
 
@@ -46,7 +47,7 @@
 - 5 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 5 point due to learning curve).
 
 - Generate a list of job postings from database. [Add / Delete / Modify Job Postings](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16).
-- 0 point (This task is simple given that any user accessing our app will first be brought to the job browsing page. The authorization will affect whether a user can or can’t apply to a job).
+- 5 point (This task is simple given that any user accessing our app will first be brought to the job browsing page. The authorization will affect whether a user can or can’t apply to a job).
 
 - (Extra) Ability to use the search bar (filtering by name)
 
@@ -72,10 +73,10 @@
 - Apply button
 - Applications DB linking JP to Student
 - Done in [Application System for Students #33](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/33)
-- 3 points (This developer has knowledge in DB design so he will find an optimal design for Firebase to store multiple applicants in one job posting.
+- 5 points (This developer has knowledge in DB design so he will find an optimal design for Firebase to store multiple applicants in one job posting.
 
 ### Tasks for User Story #5:
-* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/33) - Application System for Students (2 Points)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/33) - Application System for Students (5 Points)
 
 **Risk**: Redundancy and incorrect memory location. If the system is designed poorly, there will be a waste of already limited memory (free Firebase version). The database could be corrupted and the information would be flawed (wrong student for wrong job and vice-versa) making the website completely useless. There should be very careful care put in the DB design to make sure that the correct information is stored in the right job. 
 
@@ -87,20 +88,20 @@
 - Remove Job Postings
 - Edit Job Postings
 - All are completed in [Add / Delete / Modify Job Postings](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16).
-- 3 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 3 point due to learning curve. Moreover the developer needs to set up the backend in firebase).
+- 5 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 3 point due to learning curve. Moreover the developer needs to set up the backend in firebase).
 
 ### Tasks for User Story #6:
-* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16) - Add / Delete / Modify Job Postings (2 Points)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/16) - Add / Delete / Modify Job Postings (5 Points)
 
 **Risk**: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
 
 ### User Story #7: As an Employer I want to be able to see all the applicants to my job postings in a separate menu to not be confused with the info on the main menu.
 - Separate menu button that leads to a separate page.
 - Done in [Employer Applicants Menu #34](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/34)
-- 3 points (This task requires an overwrite of the main App page, and integration of a new dependency: React Web Hooks.)
+- 5 points (This task requires an overwrite of the main App page, and integration of a new dependency: React Web Hooks.)
 
 ### Tasks for User Story #7:
-* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/34) - Employer Applicants Menu (3 Points)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/34) - Employer Applicants Menu (5 Points)
 
 **Risk**: Potential risk would be that the menu browsing would be corrupted and both pages would be corrupted. This needs careful planning and integration of the existing main page into webhooks, before starting a new page development
 
@@ -133,8 +134,8 @@
 ### User Story #9: As a Developer I would like to be able to test my software at each new integration because I want to continuously insure the validity of my code.
 
 ### Tasks for User Story #9:
-* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/32) - Continuous Integration (1 Points)
-* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/78) - Continuous Integration with CircleCI (3 Points)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/32) - Continuous Integration (3 Points)
+* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/78) - Continuous Integration with CircleCI (5 Points)
 
 **Risk**: Potential risk would be that the tests are written in such a way that it would fail even if the code is valid. This would cause a severe slow down of production.
 
@@ -156,9 +157,9 @@
 
 **Risk**: Potential risk would be that the tests are written in such a way that it would fail even if the code is valid. This would cause a severe slow down of production.
 
-### User Story #11: As a Web Developer I would like to be able to test each of my Components' performance individually because to assess 
+### User Story #11: As a Web Developer I would like to be able assess the code coverage of my Components' tests because I want to cover at least 60%
 
-### Tasks for User Story #12:
+### Tasks for User Story #11:
 * [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/81) - Integrate Code Coverage (3 points)
 
 
