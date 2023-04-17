@@ -21,7 +21,7 @@
 - Done in [Employer/Student user type + user permissions #35](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35)
 
 ### Tasks for User Story #2:
-* [Task #0](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/10) - Adding REDUX for State managment (1 point)
+* [Task #0](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/10) - Adding REDUX for State management (1 point)
 * [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35) - User Permissions (3 Points)
 * [Task #2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/48) - Two separate Log-in Buttons for Employer and Student (2 Points)
 * [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/50) - Utilize Redux to transfer user states across components (4 Points)
