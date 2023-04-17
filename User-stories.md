@@ -21,6 +21,7 @@
 - Done in [Employer/Student user type + user permissions #35](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35)
 
 ### Tasks for User Story #2:
+* [Task #0](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/10) - Adding REDUX for State managment (1 point)
 * [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/35) - User Permissions (3 Points)
 * [Task #2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/48) - Two separate Log-in Buttons for Employer and Student (2 Points)
 * [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/50) - Utilize Redux to transfer user states across components (4 Points)
@@ -130,6 +131,15 @@
 **Risk**: Potential risk would be that the data is mapped incorrectly or that there are inconsistencies with the flow of our data. We can implement some forms of black-box testing in order to ensure that these risks to come to fruition.
 
 ## As a Developer
+
+### User Story #0: As a developer I want to have a version controller, a host, an authenticator and a database for my Website
+
+### Tasks for User Story #0:
+* [task 1] - Setting up Github (3 points)
+* [task 2] - Setting up ReadMe (1 point1)
+* [task 3] - Setting up Setting up Website and Hosting (5 points)
+* [task 4](https://github.com/yasminehilout/Big-Eaters-soen341project2023/pull/12) - Setting up Firebase (3 points)
+
 
 ### User Story #9: As a Developer I would like to be able to test my software at each new integration because I want to continuously insure the validity of my code.
 
