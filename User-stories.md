@@ -112,7 +112,7 @@
 - 3 points (This developer has previous experience with web development though has never worked with react and firebase, hence making this task a 3 point due to learning curve.).
 
 ### Tasks for User Story #13:
-* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/85) - Employer Profile Creation (3 Points)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/85) - Employer Profile Creation (5 Points)
 * [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/86) - Updated Employer Profile Fields (2 Points)
 
 ## As an Admin
