@@ -53,7 +53,7 @@
 - (Extra) Ability to use the search bar (filtering by name)
 
 ### Tasks for User Story #3:
-* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) - Setup the user authentication + Create Nav bar (5 Points)
+* [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/15) - Setup the user authentication + Create Nav bar (6 Points)
 
 **Risk**: This user story is very important due to its potential risks. The job postings will appear whether a user is or isn't signed in, making its functionality imperative as it functions our home page. This originates from the job posting component, making it a larger component than other. A possible countermeasure is to break down this component in order to improve testability and and reduce the risk of the whole application crashing.
 
