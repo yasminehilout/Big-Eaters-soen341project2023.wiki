@@ -156,14 +156,14 @@
 * [Task #1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/59) - UAT-1 Authentication Component TESTING (3 Points)
 * [Task #2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/63) - UAT-2 NavBar TESTING (1 Points)
 * [Task #3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/64) - UAT-3 StudentProfile TESTING (1 Points)
-* [Task #4](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/65) - UAT-4 LogoutMenu TESTING (3 Points)
+* [Task #4](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/65) - UAT-4 LogoutMenu TESTING (2 Points)
 * [Task #5](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/66) - UAT-5 EmployerProfile TESTING (1 Points)
 * [Task #6](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/67) - UAT-6 LoginMenu TESTING (3 Points)
 * [Task #7](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/68) - UAT-7 Browsing TESTING (2 Points)
 * [Task #8](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/89) - UAT-8 Application TESTING (2 points)
 * [Task #9](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/90) - UAT-9 Index TESTING (2 points)
-* [Task #10](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/91) - UAT-10 NotificationsButton TESTING (3 points)
-* [Task #11](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/92) - UAT-11 UploadFile TESTING (3 points)
+* [Task #10](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/91) - UAT-10 NotificationsButton TESTING (2 points)
+* [Task #11](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/92) - UAT-11 UploadFile TESTING (2 points)
 
 
 **Risk**: Potential risk would be that the tests are written in such a way that it would fail even if the code is valid. This would cause a severe slow down of production.
