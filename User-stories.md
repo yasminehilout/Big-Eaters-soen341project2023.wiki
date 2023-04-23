@@ -137,8 +137,8 @@
 ### Tasks for User Story #0:
 * [task 1] - Setting up Github (3 points)
 * [task 2] - Setting up ReadMe (1 point1)
-* [task 4](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/11) - Add Firebase for hosting + backend (5 points)
-* [task 5](https://github.com/yasminehilout/Big-Eaters-soen341project2023/pull/12) - Setting up Firebase (3 points)
+* [task 3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/11) - Add Firebase for hosting + backend (5 points)
+* [task 4](https://github.com/yasminehilout/Big-Eaters-soen341project2023/pull/12) - Setting up Firebase (3 points)
 
 
 ### User Story #9: As a Developer I would like to be able to test my software at each new integration because I want to continuously insure the validity of my code.
