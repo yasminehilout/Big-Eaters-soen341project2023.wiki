@@ -7,7 +7,7 @@
 - Readable and multi-platform font [Stylize the Job Postings page.](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/18).
 - 3 points (We assign 3 points for this task given that the developer has worked with HTML and css previously and needs to develop the majority of the css for the job postings page).
 
-- Logo design and integration (https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/104)
+- Logo design and integration [Design and Integrate Website Logo](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/104)
 - 3 Points (We assign 3 points for this task given that the developed has no previous experience with graphic design or css.
 
 ### Tasks for User Story #1:
