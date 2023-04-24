@@ -7,10 +7,14 @@
 - Readable and multi-platform font [Stylize the Job Postings page.](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/18).
 - 3 points (We assign 3 points for this task given that the developer has worked with HTML and css previously and needs to develop the majority of the css for the job postings page).
 
+- Logo design and integration (https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/104)
+- 3 Points (We assign 3 points for this task given that the developed has no previous experience with graphic design or css.
+
 ### Tasks for User Story #1:
 * [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/17) - Stylize Navbar (1 Points)
 * [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/18) - Stylize the Job Postings page (1 Points)
 * [Task 3](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/74) - Stylize the Job Postings page (1 Points)
+* [Task 4](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/104) - Create and Implement Website Logo (3 Points)
 
 **Risks**: A potential risk with this user story is if we encounter issues related to code review if the code is repetitive. A solution for this possible encounter would be to refactor our css in order to make it as reusable as possible and avoid duplicate code.
 
