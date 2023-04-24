@@ -68,7 +68,7 @@
 
 ### Tasks for User Story #4:
 * [Task 1](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/23) - Student Profile Management (5 Points)
-* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/31) - User Edit Profile Menu Modal (3 Points)
+* [Task 2](https://github.com/yasminehilout/Big-Eaters-soen341project2023/issues/31) - User Edit Profile Menu Modal (4 Points)
 
 ### User Story #5: As a student I want to be able to apply to a job by pressing the Apply button because I want to send my information to the interested Employer
 - Apply button
